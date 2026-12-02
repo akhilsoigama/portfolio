@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: "Akhil Soigama - Portfolio",
-  description: "Welcome to my portfolio website. I'm a developer passionate about building amazing web experiences.",
+  description: "Full-Stack React, Node.js, and TypeScript developer portfolio showcasing RuralSpark, InfraSocket, Meraki Group Tuition Classes, and scalable web applications.",
   icons: {
     icon: "https://portfolio-akhilsoigamas-projects.vercel.app/favicon.ico", 
     apple: "https://portfolio-akhilsoigamas-projects.vercel.app/apple-touch-icon.png", 
@@ -23,7 +23,7 @@ export const metadata = {
   },
   openGraph: {
     title: "Akhil Soigama - Portfolio",
-    description: "Welcome to my portfolio website. I'm a developer passionate about building amazing web experiences.",
+    description: "Full-Stack React, Node.js, and TypeScript developer portfolio showcasing RuralSpark, InfraSocket, Meraki Group Tuition Classes, and scalable web applications.",
     url: "https://portfolio-akhilsoigamas-projects.vercel.app/", 
     siteName: "Akhil Soigama",
     images: [

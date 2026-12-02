@@ -143,23 +143,6 @@ const Experience = () => {
           "Integrated real-time updates for appointments, prescriptions, and admissions.",
         ],
       },
-      {
-        title: "Education Management System (PWA)",
-        company: "Personal Project • Full-Stack",
-        duration: "Aug 2025 - Present",
-        description:
-          "Architected an offline-first education ERP to centralize attendance, fees, and academic operations with installable PWA capabilities and reliable data synchronization.",
-        image: "/education.png",
-        imageAlt: "Education management system interface on a laptop",
-        priority: false,
-        unoptimized: false,
-        techStack: ["React.js + Vite", "PWA", "IndexedDB", "Adonis.js", "PostgreSQL","Role-Based UI"],
-        highlights: [
-          "Designed data sync flows to safely reconcile offline activity with the server.",
-          "Implemented attendance and fee management modules with audit-ready histories.",
-          "Focused on performance by lazy-loading heavy screens and optimizing queries.",
-        ],
-      },
     ],
     []
   );

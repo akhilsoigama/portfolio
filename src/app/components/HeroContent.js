@@ -3,10 +3,12 @@ import { Button } from "@/components/ui/button";
 import { Typography, Tooltip } from "@mui/material";
 import { SparkleIcon } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 import { Inter, Poppins } from "next/font/google";
 import { FadeIn, HoverScale, ScaleUp } from "../motion/Motion";
 import { TypingAnimation } from "@/components/magicui/typing-animation";
 import ProfileImage from "./ProfileImage";
+import { GitHubIcon, InstagramIcon } from "./SocialIcons";
 
 const inter = Inter({ subsets: ["latin"], weight: ["400", "700"] });
 const poppins = Poppins({ subsets: ["latin"], weight: ["400", "600", "700"] });
@@ -36,7 +38,7 @@ const HeroContent = () => {
                   component="h2"
                   className={`font-extrabold sm:text-5xl md:text-6xl lg:text-7xl ${poppins.className}`}
                 >
-                  Hello, I'm
+                  Hello, I&apos;m
                 </Typography>
               </div>
             </FadeIn>
@@ -63,30 +65,42 @@ const HeroContent = () => {
                   <div className="mt-4 flex flex-col sm:flex-row gap-4">
                     <div className="flex gap-4">
                       <Tooltip title="GitHub" arrow>
-                        <Link href="https://github.com" target="_blank" passHref>
+                        <Link href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" passHref>
                           <HoverScale>
-                            <button className="dark:bg-white bg-slate-800/20 hover:bg-slate-200 dark:hover:bg-slate-400 p-3 rounded-lg backdrop-blur-md transition-all duration-300">
-                              <img src="/github-142-svgrepo-com.svg" alt="GitHub" width={24} height={24} />
+                            <button
+                              type="button"
+                              aria-label="GitHub"
+                              className="dark:bg-white bg-slate-800/20 hover:bg-slate-200 dark:hover:bg-slate-400 p-3 rounded-lg backdrop-blur-md transition-all duration-300"
+                            >
+                              <GitHubIcon className="w-6 h-6 text-black" />
                             </button>
                           </HoverScale>
                         </Link>
                       </Tooltip>
 
                       <Tooltip title="YouTube" arrow>
-                        <Link href="https://www.youtube.com/@science_panther" target="_blank" passHref>
+                        <Link href="https://www.youtube.com/@science_panther" target="_blank" rel="noopener noreferrer" aria-label="YouTube" passHref>
                           <HoverScale>
-                            <button className="dark:bg-white bg-slate-800/20 hover:bg-slate-200 dark:hover:bg-slate-400 p-3 rounded-lg backdrop-blur-md transition-all duration-300">
-                              <img src="/youtube-svgrepo-com.svg" alt="YouTube" width={24} height={24} />
+                            <button
+                              type="button"
+                              aria-label="YouTube"
+                              className="dark:bg-white bg-slate-800/20 hover:bg-slate-200 dark:hover:bg-slate-400 p-3 rounded-lg backdrop-blur-md transition-all duration-300"
+                            >
+                              <Image src="/youtube-svgrepo-com.svg" alt="YouTube" width={24} height={24} className="w-6 h-6" />
                             </button>
                           </HoverScale>
                         </Link>
                       </Tooltip>
 
                       <Tooltip title="Instagram" arrow>
-                        <Link href="https://www.instagram.com/akhil_soigama_/" target="_blank" passHref>
+                        <Link href="https://www.instagram.com/akhil_soigama_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" passHref>
                           <HoverScale>
-                            <button className="dark:bg-white bg-slate-800/20 hover:bg-slate-200 dark:hover:bg-slate-400 p-3 rounded-lg backdrop-blur-md transition-all duration-300">
-                              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/2048px-Instagram_logo_2016.svg.png" alt="Instagram" width={24} height={24} />
+                            <button
+                              type="button"
+                              aria-label="Instagram"
+                              className="dark:bg-white bg-slate-800/20 hover:bg-slate-200 dark:hover:bg-slate-400 p-3 rounded-lg backdrop-blur-md transition-all duration-300"
+                            >
+                              <InstagramIcon className="w-6 h-6" />
                             </button>
                           </HoverScale>
                         </Link>

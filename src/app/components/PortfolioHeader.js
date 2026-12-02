@@ -40,7 +40,7 @@ const PortfolioHeader = () => {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.3 }}
         >
-          {["Home", "Skills", "Experience", "Contact"].map((item) => (
+          {["Home", "Skills", "Experience", "Projects", "Contact"].map((item) => (
             <motion.div
               key={item}
               className="text-black dark:text-white hover:text-blue-600 transition"
@@ -152,7 +152,7 @@ const PortfolioHeader = () => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.5 }}
               >
-                {["Home", "Skills", "Experience", "Contact"].map((item, index) => (
+                {["Home", "Skills", "Experience", "Projects", "Contact"].map((item, index) => (
                   <motion.li
                     key={item}
                     initial={{ opacity: 0, x: -20 }}

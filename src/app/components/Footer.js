@@ -4,13 +4,35 @@ import { Tooltip } from '@mui/material';
 import { motion } from 'framer-motion';
 import { Oleo_Script } from 'next/font/google';
 import Link from 'next/link';
+import Image from 'next/image';
+import { GitHubIcon, InstagramIcon } from './SocialIcons';
 const oleo = Oleo_Script({ subsets: ["latin"], weight: ["400", "700"] });
 
 const Footer = () => {
   const socialLinks = [
-    { title: "github", src: '/github-142-svgrepo-com.svg', url: 'https://github.com/yourusername' },
-    { title: "instagram", src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/2048px-Instagram_logo_2016.svg.png', url: 'https://www.instagram.com/akhil_soigama_/' },
-    { title: "youtube", src: '/youtube-svgrepo-com.svg', url: 'https://www.youtube.com/@science_panther' },
+    {
+      title: "GitHub",
+      url: "https://github.com/yourusername",
+      icon: <GitHubIcon className="w-6 h-6 text-black" />,
+    },
+    {
+      title: "Instagram",
+      url: "https://www.instagram.com/akhil_soigama_/",
+      icon: <InstagramIcon className="w-6 h-6" />,
+    },
+    {
+      title: "YouTube",
+      url: "https://www.youtube.com/@science_panther",
+      icon: (
+        <Image
+          src="/youtube-svgrepo-com.svg"
+          alt="YouTube"
+          width={24}
+          height={24}
+          className="w-6 h-6"
+        />
+      ),
+    },
   ];
 
   return (
@@ -24,24 +46,23 @@ const Footer = () => {
         <p className="text-3xl font-semibold" style={{ fontFamily: oleo.style.fontFamily }}
         >Akhil</p>
         <div className="flex space-x-4">
-          {socialLinks.map((link, index) => (
-            <Tooltip title={link.title} arrow key={index}>
+          {socialLinks.map((link) => (
+            <Tooltip title={link.title} arrow key={link.title}>
               <Link
-                href={link.url} key={index}
+                href={link.url}
                 target="_blank"
+                rel="noopener noreferrer"
+                aria-label={link.title}
                 passHref
               >
                 <motion.button
+                  type="button"
+                  aria-label={link.title}
                   whileHover={{ scale: 1.1 }}
                   whileTap={{ scale: 0.9 }}
                   className="dark:bg-white bg-slate-800/20 hover:bg-slate-200 dark:hover:bg-slate-400 p-3 rounded-lg backdrop-blur-md transition-all duration-300"
                 >
-                  <img
-                    src={link.src}
-                    alt="GitHub"
-                    width={24}
-                    height={24}
-                  />
+                  {link.icon}
                 </motion.button>
               </Link>
             </Tooltip>

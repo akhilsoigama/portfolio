@@ -5,6 +5,7 @@ import HeroContent from "./HeroContent";
 import Skills from "./Skills";
 import Education from "./Education";
 import Experience from "./Experience";
+import Projects from "./Projects";
 import LifeSkills from "./LifeSkills";
 import ContactPage from "./Contact";
 import Footer from "./Footer";
@@ -51,6 +52,9 @@ const Hero = () => {
             </div>
             <div className="relative z-30">
                 <Experience />
+            </div>
+            <div className="relative z-30">
+                <Projects />
             </div>
             {/* <div className="relative z-30">
                 <Certificate />
